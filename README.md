@@ -9,6 +9,7 @@ An [agent skill](skills/msft-rsu-yearly-fastds/SKILL.md) for people who hold Mic
 
 - **A year-by-year comparison** of restricted stock units (RSUs) vested, employee stock purchase plan (ESPP) purchases, shares held and sold, dividends, US withholding, cash balances and estimated short- and long-term gains or losses.
 - **An ITR reconciliation** covering foreign assets, capital gains, Income from Other Sources, foreign income and tax relief. It distinguishes confirmed omissions from missing evidence. A blank schedule alone does not prove that tax went unpaid.
+- **Best-effort adjustments to avoid double counting.** The skill checks whether a documented **Section 54F exemption** or capital loss explains why taxable gains differ from broker estimates. It also checks whether you already reported foreign dividends under **Income from Other Sources**. It adjusts estimates only where the records support a match, never offsets dividends against unrelated interest, and flags uncertain items for your CA.
 - **A FAST-DS estimate, where relevant.** The skill separates potentially untaxed foreign income or unexplained assets (Category A) from eligible omitted assets acquired from explained sources (Category B). It shows the tax, additional amount and any one-time fee separately, plus what changes if you can prove income was already reported. The Rs 20 lakh asset check is not a calculation of tax due.
 
 ## Where to get your files
